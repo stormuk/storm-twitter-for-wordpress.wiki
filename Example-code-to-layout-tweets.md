@@ -3,7 +3,7 @@ Thanks very much to Emma from [Red Earth Design](http://www.redearthdesign.com) 
     // draft sample display for array returned from oAuth Twitter Feed for Developers WP plugin
     // http://wordpress.org/extend/plugins/oauth-twitter-feed-for-developers/
 
-    $tweets = getTweets('twitter_username_here', 1);//change number up to 20 for number of tweets
+    $tweets = getTweets(1, 'twitter_username_here');//change number up to 20 for number of tweets
     if(is_array($tweets)){
     
     // to use with intents
